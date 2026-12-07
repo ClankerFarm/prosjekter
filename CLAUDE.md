@@ -12,7 +12,7 @@ før du endrer noe i det, og hold endringen innenfor den mappen.
   deles under deres vilkår (for eksempel GPL) uten å spørre.
 
 Følg ClankerFarm-standarden:
-https://github.com/ClankerFarm/clanker-farm-standard/blob/main/plugins/clanker-workflow/arbeidsvaner.md
+https://github.com/ClankerFarm/clanker-farm-standard/blob/main/plugins/clanker-workflow/working-habits.md
 
 Kort:
 - Spør før push til `main`, merge, sletting, endring av innstillinger og publisering.
